@@ -1,0 +1,29 @@
+# Dependencias
+vendor/
+node_modules/
+assets/vendor/
+
+# Caché y logs
+var/
+
+# Assets generados
+public/bundles/
+public/assets/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Variables de entorno y secretos
+.env.local
+.env.*.local
+.env.local.php
+.env.docker
+
+# Ficheros subidos
+public/uploads/
